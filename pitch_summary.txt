@@ -1,0 +1,9 @@
+s1: pitch_keypoints=9 ball=10 gk=0 player=18 ref=0
+s2: pitch_keypoints=9 ball=2 gk=1 player=15 ref=2
+s3: pitch_keypoints=9 ball=9 gk=0 player=18 ref=2
+s4: pitch_keypoints=9 ball=9 gk=0 player=22 ref=2
+s5: pitch_keypoints=17 ball=0 gk=0 player=15 ref=1
+v15: pitch_keypoints=8 ball=9 gk=0 player=15 ref=2
+v21: pitch_keypoints=14 ball=1 gk=0 player=11 ref=2
+v3: pitch_keypoints=9 ball=4 gk=0 player=12 ref=1
+v9: pitch_keypoints=11 ball=6 gk=0 player=17 ref=1
